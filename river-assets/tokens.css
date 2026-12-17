@@ -1,0 +1,22 @@
+:root{
+  --river-blue: #0F7EFF;
+  --river-logo-blue: #0195FF;
+  --river-deep-blue: #0950A4;
+  --river-mid-blue: #6FC0FF;
+  --river-light-blue: #D3E9FA;
+  --river-edge-blue: #C9E1F3;
+  --river-page: #F5FAFF;
+  --river-white: #FFFFFF;
+  --river-ink: #102C40;
+  --river-slate: #4B667A;
+  --river-font: AllRoundGothic, 'Nunito', system-ui, sans-serif;
+  --river-button-radius: 14px;
+  --river-card-radius: 28px;
+  --river-card-border: 3px solid var(--river-edge-blue);
+  --river-card-slab: 0 12px 0 var(--river-edge-blue);
+  --river-page-pad: clamp(20px, 5.5vw, 80px);
+  --river-ease-button: cubic-bezier(.2, .9, .3, 1.2);
+  --river-ease-card: cubic-bezier(.2, .9, .3, 1.12);
+  --river-ease-wave-in: cubic-bezier(.5, .05, .25, 1);
+  --river-ease-wave-out: cubic-bezier(.45, 0, .2, 1);
+}
