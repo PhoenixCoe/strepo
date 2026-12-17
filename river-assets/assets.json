@@ -648,6 +648,20 @@
    "file": "logos/river-favicon.svg",
    "use": "Browser tab. Blue on light, mid blue on dark.",
    "bg": "#F5FAFF"
+  },
+  {
+   "id": "river-share-card",
+   "name": "Share picture",
+   "file": "logos/river-share-card.svg",
+   "use": "Link previews, 1200 x 630. The PNG is next to it as river-share-card.png.",
+   "bg": "#F5FAFF"
+  },
+  {
+   "id": "river-app-icon",
+   "name": "Home-screen icon",
+   "file": "logos/river-app-icon.svg",
+   "use": "Phone home screens, 180 x 180. The PNG is next to it as river-apple-touch-icon.png.",
+   "bg": "#F5FAFF"
   }
  ],
  "tokens": {
